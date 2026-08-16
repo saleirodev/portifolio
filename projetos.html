@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Projetos — SALEIRO_OS</title>
+
+    <link
+        rel="stylesheet"
+        href="projetos.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         FUNDO
+         ===================================================== -->
+
+    <div class="fundo">
+
+        <div class="grade"></div>
+
+        <div class="ruido"></div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         JANELA PRINCIPAL
+         ===================================================== -->
+
+    <main class="computador">
+
+
+        <!-- =================================================
+             BARRA SUPERIOR
+             ================================================= -->
+
+        <header class="barra-superior">
+
+            <div class="controles">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </div>
+
+
+            <div class="titulo-sistema">
+
+                SALEIRO_OS
+
+            </div>
+
+
+            <div class="sistema-status">
+
+                ● ONLINE
+
+            </div>
+
+        </header>
+
+
+
+        <!-- =================================================
+             BARRA DE NAVEGAÇÃO
+             ================================================= -->
+
+        <div class="barra-navegacao">
+
+            <button
+                id="voltar"
+                type="button"
+            >
+                ←
+            </button>
+
+
+            <button
+                id="avancar"
+                type="button"
+            >
+                →
+            </button>
+
+
+            <button
+                id="inicio"
+                type="button"
+            >
+                ↑
+            </button>
+
+
+            <div class="caminho">
+
+                <span>
+                    SALEIRO_OS
+                </span>
+
+                <b>
+                    /
+                </b>
+
+                <strong>
+                    PROJETOS
+                </strong>
+
+            </div>
+
+
+            <div class="pesquisa">
+
+                <span>
+                    🔍
+                </span>
+
+                <input
+                    type="text"
+                    id="pesquisa"
+                    placeholder="procurar..."
+                >
+
+            </div>
+
+        </div>
+
+
+
+        <!-- =================================================
+             CORPO
+             ================================================= -->
+
+        <div class="corpo">
+
+
+            <!-- =============================================
+                 MENU LATERAL
+                 ============================================= -->
+
+            <aside class="menu-lateral">
+
+
+                <div class="menu-titulo">
+                    COMPUTADOR
+                </div>
+
+
+                <a href="index.html">
+
+                    <span>⌂</span>
+
+                    Início
+
+                </a>
+
+
+                <a
+                    href="projetos.html"
+                    class="ativo"
+                >
+
+                    <span>📁</span>
+
+                    Projetos
+
+                </a>
+
+
+                <a href="sobre.html">
+
+                    <span>▣</span>
+
+                    Sobre
+
+                </a>
+
+
+                <a href="#">
+
+                    <span>⚙</span>
+
+                    Serviços
+
+                </a>
+
+
+                <div class="separador"></div>
+
+
+                <div class="menu-titulo">
+                    OUTROS
+                </div>
+
+
+                <a href="#">
+
+                    <span>🤖</span>
+
+                    Assistente
+
+                </a>
+
+
+                <a href="#">
+
+                    <span>🧪</span>
+
+                    Laboratório
+
+                </a>
+
+
+                <a href="#">
+
+                    <span>🔒</span>
+
+                    Painel
+
+                </a>
+
+
+                <div class="versao">
+
+                    SALEIRO_OS
+
+                    <br>
+
+                    versão 01.0
+
+                </div>
+
+
+            </aside>
+
+
+
+            <!-- =============================================
+                 ÁREA DE ARQUIVOS
+                 ============================================= -->
+
+            <section class="arquivos">
+
+
+                <div class="cabecalho-arquivos">
+
+                    <div>
+
+                        <span class="mini-titulo">
+                            DIRETÓRIO
+                        </span>
+
+                        <h1>
+                            Projetos
+                        </h1>
+
+                    </div>
+
+
+                    <div class="contador">
+
+                        <strong id="contador">
+                            3
+                        </strong>
+
+                        itens
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- =========================================
+                     GRID
+                     ========================================= -->
+
+                <div
+                    class="grid-arquivos"
+                    id="gridArquivos"
+                >
+
+
+                    <!-- DOM MARTINS -->
+
+                    <article
+                        class="arquivo"
+                        data-nome="dom martins barbearia"
+                        data-tipo="projeto"
+                    >
+
+                        <button
+                            class="icone-pasta"
+                            data-projeto="dom"
+                            type="button"
+                        >
+
+                            <span>
+                                📁
+                            </span>
+
+                        </button>
+
+
+                        <div class="nome-arquivo">
+
+                            DOM_MARTINS
+
+                        </div>
+
+
+                        <small>
+
+                            site / sistema
+
+                        </small>
+
+                    </article>
+
+
+
+                    <!-- LABORATÓRIO -->
+
+                    <article
+                        class="arquivo"
+                        data-nome="laboratorio experimentos"
+                        data-tipo="projeto"
+                    >
+
+                        <button
+                            class="icone-pasta"
+                            data-projeto="lab"
+                            type="button"
+                        >
+
+                            <span>
+                                📁
+                            </span>
+
+                        </button>
+
+
+                        <div class="nome-arquivo">
+
+                            LABORATORIO
+
+                        </div>
+
+
+                        <small>
+
+                            experimentos
+
+                        </small>
+
+                    </article>
+
+
+
+                    <!-- PROJETO SECRETO -->
+
+                    <article
+                        class="arquivo restrito"
+                        data-nome="projeto secreto"
+                        data-tipo="restrito"
+                    >
+
+                        <button
+                            class="icone-pasta"
+                            data-projeto="secreto"
+                            type="button"
+                        >
+
+                            <span>
+                                🔒
+                            </span>
+
+                        </button>
+
+
+                        <div class="nome-arquivo">
+
+                            PROJETO_03
+
+                        </div>
+
+
+                        <small>
+
+                            acesso restrito
+
+                        </small>
+
+                    </article>
+
+
+
+                    <!-- NÃO ABRIR -->
+
+                    <article
+                        class="arquivo oculto"
+                        data-nome="nao abrir"
+                        data-tipo="segredo"
+                    >
+
+                        <button
+                            class="icone-pasta"
+                            data-projeto="nao-abrir"
+                            type="button"
+                        >
+
+                            <span>
+                                📄
+                            </span>
+
+                        </button>
+
+
+                        <div class="nome-arquivo">
+
+                            NAO_ABRIR.txt
+
+                        </div>
+
+
+                        <small>
+
+                            arquivo de texto
+
+                        </small>
+
+                    </article>
+
+
+                </div>
+
+
+
+                <!-- =========================================
+                     INFORMAÇÕES
+                     ========================================= -->
+
+                <div class="barra-inferior">
+
+                    <span>
+                        SALEIRO_OS
+                    </span>
+
+
+                    <span id="mensagemSistema">
+
+                        pronto.
+
+                    </span>
+
+                </div>
+
+
+            </section>
+
+        </div>
+
+
+
+        <!-- =================================================
+             BARRA DE STATUS
+             ================================================= -->
+
+        <footer class="barra-status">
+
+            <span>
+                sistema operacional ativo
+            </span>
+
+
+            <span>
+                memória: 47%
+            </span>
+
+
+            <span>
+                conexão: estável
+            </span>
+
+        </footer>
+
+
+    </main>
+
+
+
+    <!-- =====================================================
+         JANELA DE ARQUIVO
+         ===================================================== -->
+
+    <div
+        class="janela"
+        id="janela"
+    >
+
+        <div class="janela-topo">
+
+            <span id="tituloJanela">
+                arquivo
+            </span>
+
+
+            <button
+                id="fecharJanela"
+                type="button"
+            >
+                ×
+            </button>
+
+        </div>
+
+
+        <div
+            class="janela-conteudo"
+            id="conteudoJanela"
+        >
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =====================================================
+         ALERTA
+         ===================================================== -->
+
+    <div
+        class="alerta"
+        id="alerta"
+    >
+
+        <div class="alerta-caixa">
+
+            <div class="alerta-icone">
+                !
+            </div>
+
+
+            <div>
+
+                <strong id="tituloAlerta">
+                    acesso negado
+                </strong>
+
+                <p id="textoAlerta">
+                    você não deveria estar aqui.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <script src="projetos.js"></script>
+
+</body>
+
+</html>

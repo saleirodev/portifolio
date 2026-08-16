@@ -1,0 +1,537 @@
+:root {
+    --bg: #080808;
+    --panel: #101010;
+    --border: #292929;
+    --text: #f2f2f2;
+    --muted: #858585;
+    --red: #ff3030;
+    --green: #54e38e;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Inter", sans-serif;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+
+    position: fixed;
+    inset: 0;
+
+    background-image:
+        linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
+
+    background-size: 40px 40px;
+
+    pointer-events: none;
+
+    z-index: -2;
+}
+
+.noise {
+    position: fixed;
+    inset: 0;
+
+    opacity: .03;
+
+    pointer-events: none;
+
+    background-image: url("https://grainy-gradients.vercel.app/noise.svg");
+
+    z-index: 100;
+}
+
+
+/* HEADER */
+
+.topbar {
+    height: 75px;
+
+    padding: 0 6vw;
+
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    border-bottom: 1px solid var(--border);
+}
+
+.logo {
+    color: white;
+
+    text-decoration: none;
+
+    font-size: 1.1rem;
+
+    font-weight: 900;
+
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: var(--red);
+}
+
+.status {
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    color: var(--muted);
+
+    font-family: "Courier Prime", monospace;
+
+    font-size: .65rem;
+}
+
+.status span {
+    width: 7px;
+    height: 7px;
+
+    background: var(--green);
+
+    border-radius: 50%;
+
+    box-shadow: 0 0 10px var(--green);
+}
+
+
+/* INTRO */
+
+.contact-intro {
+    width: min(1100px, 88%);
+
+    margin: 120px auto 80px;
+}
+
+.label {
+    color: var(--red);
+
+    font-family: "Courier Prime", monospace;
+
+    font-size: .7rem;
+
+    margin-bottom: 25px;
+}
+
+.contact-intro h1 {
+    font-size: clamp(4rem, 10vw, 9rem);
+
+    line-height: .82;
+
+    letter-spacing: -7px;
+
+    font-weight: 900;
+}
+
+.contact-intro h1 span {
+    color: transparent;
+
+    -webkit-text-stroke: 1px white;
+}
+
+.contact-intro p {
+    max-width: 520px;
+
+    margin-top: 35px;
+
+    color: var(--muted);
+
+    line-height: 1.7;
+}
+
+
+/* GRID */
+
+.contact-grid {
+    width: min(1100px, 88%);
+
+    margin: auto;
+
+    display: grid;
+
+    grid-template-columns: .9fr 1.1fr;
+
+    gap: 20px;
+}
+
+
+/* INFO */
+
+.contact-info,
+.form-container {
+    border: 1px solid var(--border);
+
+    background: var(--panel);
+
+    padding: 35px;
+}
+
+.info-title,
+.form-header {
+    display: flex;
+
+    gap: 15px;
+}
+
+.info-title span,
+.form-header span {
+    color: var(--red);
+
+    font-family: "Courier Prime", monospace;
+
+    font-size: .7rem;
+}
+
+.info-title h2,
+.form-header h2 {
+    font-size: 1.3rem;
+
+    letter-spacing: -1px;
+}
+
+.info-description {
+    color: var(--muted);
+
+    line-height: 1.7;
+
+    font-size: .85rem;
+
+    margin: 30px 0;
+}
+
+
+/* LINKS */
+
+.contact-links {
+    border-top: 1px solid var(--border);
+}
+
+.contact-item {
+    display: flex;
+
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 0;
+
+    border-bottom: 1px solid var(--border);
+
+    color: white;
+
+    text-decoration: none;
+
+    transition: .25s;
+}
+
+.contact-item:hover {
+    padding-left: 8px;
+}
+
+.item-label {
+    display: block;
+
+    color: var(--muted);
+
+    font-family: "Courier Prime", monospace;
+
+    font-size: .6rem;
+
+    margin-bottom: 7px;
+}
+
+.contact-item strong {
+    font-size: .85rem;
+}
+
+.arrow {
+    color: var(--red);
+
+    font-size: 1.2rem;
+}
+
+
+/* AVAILABILITY */
+
+.availability {
+    display: flex;
+
+    gap: 12px;
+
+    align-items: center;
+
+    margin-top: 35px;
+
+    padding: 15px;
+
+    border: 1px solid #1d3a29;
+
+    background: rgba(84, 227, 142, .03);
+}
+
+.online-dot {
+    width: 8px;
+    height: 8px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background: var(--green);
+
+    box-shadow: 0 0 10px var(--green);
+}
+
+.availability strong {
+    font-family: "Courier Prime", monospace;
+
+    color: var(--green);
+
+    font-size: .65rem;
+}
+
+.availability p {
+    color: var(--muted);
+
+    font-size: .7rem;
+
+    margin-top: 4px;
+}
+
+
+/* FORM */
+
+.form-header {
+    margin-bottom: 35px;
+}
+
+#contactForm {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 22px;
+}
+
+.input-group {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 8px;
+}
+
+.input-group label {
+    color: var(--muted);
+
+    font-family: "Courier Prime", monospace;
+
+    font-size: .65rem;
+}
+
+.input-group input,
+.input-group textarea,
+.input-group select {
+    width: 100%;
+
+    padding: 14px;
+
+    border: 1px solid #303030;
+
+    outline: none;
+
+    background: #080808;
+
+    color: white;
+
+    font-family: "Inter", sans-serif;
+
+    font-size: .8rem;
+
+    transition: .2s;
+}
+
+.input-group textarea {
+    resize: vertical;
+}
+
+.input-group input::placeholder,
+.input-group textarea::placeholder {
+    color: #444;
+}
+
+.input-group input:focus,
+.input-group textarea:focus,
+.input-group select:focus {
+    border-color: white;
+}
+
+.input-group select {
+    cursor: pointer;
+}
+
+button {
+    border: 0;
+
+    padding: 16px;
+
+    background: white;
+
+    color: black;
+
+    font-weight: 900;
+
+    font-size: .75rem;
+
+    cursor: pointer;
+
+    transition: .25s;
+}
+
+button:hover {
+    background: var(--red);
+
+    color: white;
+
+    transform: translateY(-2px);
+}
+
+#formStatus {
+    min-height: 18px;
+
+    font-family: "Courier Prime", monospace;
+
+    font-size: .7rem;
+
+    color: var(--green);
+}
+
+
+/* FINAL */
+
+.final-message {
+    width: min(900px, 88%);
+
+    margin: 180px auto;
+
+    text-align: center;
+}
+
+.line {
+    width: 60px;
+    height: 1px;
+
+    background: var(--red);
+
+    margin: 0 auto 30px;
+}
+
+.final-message p {
+    color: var(--muted);
+
+    font-size: .8rem;
+}
+
+.final-message h2 {
+    margin: 20px 0 35px;
+
+    font-size: clamp(3rem, 7vw, 6rem);
+
+    line-height: .88;
+
+    letter-spacing: -4px;
+}
+
+.final-message a {
+    color: white;
+
+    text-decoration: none;
+
+    font-family: "Courier Prime", monospace;
+
+    font-size: .7rem;
+}
+
+
+/* FOOTER */
+
+footer {
+    border-top: 1px solid var(--border);
+
+    padding: 30px 6vw;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    color: var(--muted);
+
+    font-family: "Courier Prime", monospace;
+
+    font-size: .65rem;
+}
+
+footer strong {
+    color: white;
+}
+
+footer a {
+    color: white;
+
+    text-decoration: none;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 800px) {
+
+    .contact-intro {
+        margin-top: 80px;
+    }
+
+    .contact-intro h1 {
+        letter-spacing: -4px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-info,
+    .form-container {
+        padding: 25px;
+    }
+
+    .final-message {
+        margin: 120px auto;
+    }
+
+    footer {
+        flex-direction: column;
+
+        gap: 15px;
+
+        text-align: center;
+    }
+
+}

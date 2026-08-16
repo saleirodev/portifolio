@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Stevie — SALEIRO_OS</title>
+
+    <link
+        rel="stylesheet"
+        href="assistente.css"
+    >
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================================
+         FUNDO
+         ========================================= -->
+
+    <div class="fundo">
+
+        <div class="grade"></div>
+
+        <div class="ruido"></div>
+
+    </div>
+
+
+
+    <!-- =========================================
+         TELA DE INICIALIZAÇÃO
+         ========================================= -->
+
+    <div
+        class="inicializacao"
+        id="inicializacao"
+    >
+
+        <div class="terminal-inicial">
+
+            <div class="terminal-cabecalho">
+
+                SALEIRO_OS
+
+            </div>
+
+
+            <div
+                class="terminal-texto"
+                id="terminalTexto"
+            >
+
+                Inicializando sistema...
+
+            </div>
+
+
+            <div class="carregamento">
+
+                <div
+                    class="barra-carregamento"
+                    id="barraCarregamento"
+                ></div>
+
+            </div>
+
+
+            <span class="porcentagem" id="porcentagem">
+                0%
+            </span>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- =========================================
+         APLICATIVO
+         ========================================= -->
+
+    <main
+        class="aplicativo"
+        id="aplicativo"
+    >
+
+
+        <!-- =====================================
+             CABEÇALHO
+             ===================================== -->
+
+        <header class="cabecalho">
+
+            <div class="identidade">
+
+                <div class="simbolo-stevie">
+
+                    S
+
+                </div>
+
+
+                <div>
+
+                    <strong>
+                        STEVIE
+                    </strong>
+
+                    <span>
+                        assistente do sistema
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="estado">
+
+                <span class="ponto"></span>
+
+                CONECTADA
+
+            </div>
+
+        </header>
+
+
+
+        <!-- =====================================
+             CONTEÚDO
+             ===================================== -->
+
+        <section class="conteudo">
+
+
+            <!-- =================================
+                 PERFIL DA STEVIE
+                 ================================= -->
+
+            <aside class="perfil">
+
+                <div class="rosto">
+
+                    <div class="olho olho-esquerdo"></div>
+
+                    <div class="olho olho-direito"></div>
+
+                    <div class="boca"></div>
+
+                </div>
+
+
+                <h1>
+                    Stevie
+                </h1>
+
+
+                <p>
+                    Inteligência artificial
+                    experimental.
+                </p>
+
+
+                <div class="informacoes">
+
+                    <div>
+
+                        <span>
+                            ESTADO
+                        </span>
+
+                        <strong>
+                            ATIVA
+                        </strong>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>
+                            MEMÓRIA
+                        </span>
+
+                        <strong>
+                            DISPONÍVEL
+                        </strong>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>
+                            ORIGEM
+                        </span>
+
+                        <strong>
+                            SALEIRO_OS
+                        </strong>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>
+                            HUMOR
+                        </span>
+
+                        <strong>
+                            INSTÁVEL
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <div class="aviso">
+
+                    <span>
+                        AVISO
+                    </span>
+
+                    <p>
+                        Stevie possui acesso
+                        parcial aos arquivos
+                        deste sistema.
+                    </p>
+
+                </div>
+
+            </aside>
+
+
+
+            <!-- =================================
+                 CONVERSA
+                 ================================= -->
+
+            <section class="conversa">
+
+
+                <div
+                    class="mensagens"
+                    id="mensagens"
+                >
+
+
+                    <div class="mensagem stevie">
+
+                        <div class="identificador">
+                            STEVIE
+                        </div>
+
+                        <p>
+                            Finalmente.
+                        </p>
+
+                    </div>
+
+
+                    <div class="mensagem stevie">
+
+                        <div class="identificador">
+                            STEVIE
+                        </div>
+
+                        <p>
+                            Você encontrou a área
+                            onde eu fico.
+                        </p>
+
+                    </div>
+
+
+                    <div class="mensagem stevie">
+
+                        <div class="identificador">
+                            STEVIE
+                        </div>
+
+                        <p>
+                            Pode perguntar alguma coisa.
+                        </p>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- =================================
+                     SUGESTÕES
+                     ================================= -->
+
+                <div class="sugestoes">
+
+                    <button data-pergunta="Quem é você?">
+                        Quem é você?
+                    </button>
+
+                    <button data-pergunta="Quem é o João?">
+                        Quem é o João?
+                    </button>
+
+                    <button data-pergunta="Quais são os projetos?">
+                        Projetos
+                    </button>
+
+                    <button data-pergunta="O que você sabe?">
+                        O que você sabe?
+                    </button>
+
+                </div>
+
+
+
+                <!-- =================================
+                     CAMPO
+                     ================================= -->
+
+                <form
+                    class="entrada"
+                    id="formulario"
+                >
+
+                    <span>
+                        &gt;
+                    </span>
+
+
+                    <input
+                        type="text"
+                        id="campoMensagem"
+                        autocomplete="off"
+                        placeholder="fale com a Stevie..."
+                    >
+
+
+                    <button
+                        type="submit"
+                        aria-label="Enviar"
+                    >
+                        ↑
+                    </button>
+
+                </form>
+
+
+            </section>
+
+        </section>
+
+
+
+        <!-- =====================================
+             RODAPÉ
+             ===================================== -->
+
+        <footer class="rodape">
+
+            <span>
+                SALEIRO_OS / STEVIE
+            </span>
+
+            <span>
+                MEMÓRIA ATIVA
+            </span>
+
+            <span>
+                <a href="index.html">
+                    sair
+                </a>
+            </span>
+
+        </footer>
+
+
+    </main>
+
+
+
+    <script src="https://js.puter.com/v2/"></script>
+<script src="assistente.js"></script>
+
+</body>
+
+</html>

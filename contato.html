@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contato — SALEIRO.DEV</title>
+
+    <link rel="stylesheet" href="contato.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="noise"></div>
+
+    <header class="topbar">
+
+        <a href="index.html" class="logo">
+            SALEIRO<span>.DEV</span>
+        </a>
+
+        <div class="status">
+            <span></span>
+            DISPONÍVEL PARA PROJETOS
+        </div>
+
+    </header>
+
+
+    <main>
+
+        <section class="contact-intro">
+
+            <div class="label">
+                // CANAL DE COMUNICAÇÃO
+            </div>
+
+            <h1>
+                TEM UM<br>
+                <span>PROJETO?</span>
+            </h1>
+
+            <p>
+                Você teve uma ideia.
+                Eu tenho código.
+                Talvez dê alguma coisa boa nisso.
+            </p>
+
+        </section>
+
+
+        <section class="contact-grid">
+
+
+            <!-- CONTATOS -->
+
+            <div class="contact-info">
+
+                <div class="info-title">
+                    <span>01</span>
+                    <h2>FALE COMIGO.</h2>
+                </div>
+
+                <p class="info-description">
+                    Para projetos, freelas, ideias ou simplesmente
+                    conversar sobre desenvolvimento.
+                </p>
+
+
+                <div class="contact-links">
+
+                    <a href="mailto:saleirodevcontato@gmail.com" class="contact-item">
+
+                        <div>
+                            <span class="item-label">E-MAIL</span>
+                            <strong>saleirodevcontato@gmail.com</strong>
+                        </div>
+
+                        <span class="arrow">↗</span>
+
+                    </a>
+
+
+                    <a href="https://instagram.com/saleiro.dev"
+                       target="_blank"
+                       class="contact-item">
+
+                        <div>
+                            <span class="item-label">INSTAGRAM</span>
+                            <strong>@saleiro.dev</strong>
+                        </div>
+
+                        <span class="arrow">↗</span>
+
+                    </a>
+
+                </div>
+
+
+                <div class="availability">
+
+                    <span class="online-dot"></span>
+
+                    <div>
+                        <strong>DISPONÍVEL</strong>
+
+                        <p>
+                            Atualmente aceitando novos projetos.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- FORMULÁRIO -->
+
+            <div class="form-container">
+
+                <div class="form-header">
+
+                    <span>02</span>
+
+                    <h2>MANDE UMA MENSAGEM.</h2>
+
+                </div>
+
+
+                <form id="contactForm">
+
+                    <div class="input-group">
+
+                        <label for="name">
+                            SEU NOME
+                        </label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Digite seu nome"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="email">
+                            SEU E-MAIL
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="voce@email.com"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="project">
+                            TIPO DE PROJETO
+                        </label>
+
+                        <select id="project" name="project">
+
+                            <option value="">
+                                Selecione uma opção
+                            </option>
+
+                            <option value="site">
+                                Site / Landing Page
+                            </option>
+
+                            <option value="sistema">
+                                Sistema Web
+                            </option>
+
+                            <option value="ia">
+                                Inteligência Artificial
+                            </option>
+
+                            <option value="outro">
+                                Outro
+                            </option>
+
+                        </select>
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="message">
+                            SUA IDEIA
+                        </label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="6"
+                            placeholder="Me conta um pouco sobre o projeto..."
+                            required
+                        ></textarea>
+
+                    </div>
+
+
+                    <button type="submit">
+                        ENVIAR MENSAGEM →
+                    </button>
+
+                    <p id="formStatus"></p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+
+        <section class="final-message">
+
+            <div class="line"></div>
+
+            <p>
+                Não precisa ter tudo planejado.
+            </p>
+
+            <h2>
+                UMA BOA IDEIA<br>
+                JÁ É UM COMEÇO.
+            </h2>
+
+            <a href="index.html">
+                ← VOLTAR AO INÍCIO
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        <strong>SALEIRO.DEV</strong>
+
+        <span>
+            © 2026 — JOÃO GABRIEL SALEIRO
+        </span>
+
+        <a href="sobre.html">
+            SOBRE
+        </a>
+
+    </footer>
+
+
+    <script src="contato.js"></script>
+
+</body>
+
+</html>

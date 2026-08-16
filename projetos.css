@@ -1,0 +1,1293 @@
+:root {
+
+    --fundo: #08090c;
+    --painel: #101217;
+    --painel-2: #151820;
+
+    --linha: rgba(255,255,255,.08);
+
+    --texto: #eeeeef;
+    --apagado: #777b86;
+
+    --azul: #4d8dff;
+    --amarelo: #f4c95d;
+    --vermelho: #ff5555;
+
+}
+
+
+* {
+
+    margin: 0;
+    padding: 0;
+
+    box-sizing: border-box;
+
+}
+
+
+body {
+
+    min-height: 100vh;
+
+    overflow: hidden;
+
+    background:
+        var(--fundo);
+
+    color:
+        var(--texto);
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+}
+
+
+/* =========================================================
+   FUNDO
+   ========================================================= */
+
+.fundo {
+
+    position:
+        fixed;
+
+    inset:
+        0;
+
+    z-index:
+        -5;
+
+    background:
+
+        radial-gradient(
+            circle at 20% 20%,
+            rgba(77,141,255,.08),
+            transparent 30%
+        ),
+
+        radial-gradient(
+            circle at 80% 80%,
+            rgba(150,70,255,.06),
+            transparent 30%
+        );
+
+}
+
+
+.grade {
+
+    position:
+        absolute;
+
+    inset:
+        0;
+
+    opacity:
+        .08;
+
+    background-image:
+
+        linear-gradient(
+            rgba(255,255,255,.03) 1px,
+            transparent 1px
+        ),
+
+        linear-gradient(
+            90deg,
+            rgba(255,255,255,.03) 1px,
+            transparent 1px
+        );
+
+    background-size:
+        50px 50px;
+
+}
+
+
+.ruido {
+
+    position:
+        absolute;
+
+    inset:
+        0;
+
+    opacity:
+        .025;
+
+    background-image:
+        radial-gradient(
+            white .5px,
+            transparent .5px
+        );
+
+    background-size:
+        4px 4px;
+
+}
+
+
+/* =========================================================
+   COMPUTADOR
+   ========================================================= */
+
+.computador {
+
+    position:
+        absolute;
+
+    inset:
+        4vh 4vw;
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    overflow:
+        hidden;
+
+    border:
+        1px solid var(--linha);
+
+    border-radius:
+        14px;
+
+    background:
+        rgba(10,11,15,.94);
+
+    box-shadow:
+        0 30px 100px rgba(0,0,0,.5);
+
+}
+
+
+/* =========================================================
+   BARRA SUPERIOR
+   ========================================================= */
+
+.barra-superior {
+
+    height:
+        46px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        space-between;
+
+    padding:
+        0 18px;
+
+    border-bottom:
+        1px solid var(--linha);
+
+    background:
+        #0c0d11;
+
+}
+
+
+.controles {
+
+    display:
+        flex;
+
+    gap:
+        7px;
+
+}
+
+
+.controles span {
+
+    width:
+        10px;
+
+    height:
+        10px;
+
+    border-radius:
+        50%;
+
+    background:
+        #454850;
+
+}
+
+
+.titulo-sistema {
+
+    color:
+        #9a9da7;
+
+    font-size:
+        .62rem;
+
+    font-weight:
+        800;
+
+    letter-spacing:
+        .18em;
+
+}
+
+
+.sistema-status {
+
+    color:
+        #62d991;
+
+    font-size:
+        .55rem;
+
+    font-weight:
+        800;
+
+}
+
+
+/* =========================================================
+   NAVEGAÇÃO
+   ========================================================= */
+
+.barra-navegacao {
+
+    min-height:
+        55px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        8px;
+
+    padding:
+        8px 15px;
+
+    border-bottom:
+        1px solid var(--linha);
+
+}
+
+
+.barra-navegacao button {
+
+    width:
+        30px;
+
+    height:
+        30px;
+
+    border:
+        1px solid var(--linha);
+
+    border-radius:
+        7px;
+
+    background:
+        transparent;
+
+    color:
+        #aaa;
+
+}
+
+
+.barra-navegacao button:hover {
+
+    background:
+        rgba(255,255,255,.06);
+
+    color:
+        white;
+
+}
+
+
+.caminho {
+
+    flex:
+        1;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        10px;
+
+    height:
+        30px;
+
+    padding:
+        0 12px;
+
+    border:
+        1px solid var(--linha);
+
+    border-radius:
+        7px;
+
+    color:
+        #70747e;
+
+    font-size:
+        .62rem;
+
+}
+
+
+.caminho strong {
+
+    color:
+        #ddd;
+
+}
+
+
+.pesquisa {
+
+    width:
+        180px;
+
+    height:
+        30px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        7px;
+
+    padding:
+        0 9px;
+
+    border:
+        1px solid var(--linha);
+
+    border-radius:
+        7px;
+
+}
+
+
+.pesquisa span {
+
+    font-size:
+        .65rem;
+
+}
+
+
+.pesquisa input {
+
+    width:
+        100%;
+
+    border:
+        none;
+
+    outline:
+        none;
+
+    background:
+        transparent;
+
+    color:
+        white;
+
+    font-size:
+        .62rem;
+
+}
+
+
+/* =========================================================
+   CORPO
+   ========================================================= */
+
+.corpo {
+
+    flex:
+        1;
+
+    display:
+        flex;
+
+    min-height:
+        0;
+
+}
+
+
+/* =========================================================
+   MENU LATERAL
+   ========================================================= */
+
+.menu-lateral {
+
+    width:
+        190px;
+
+    flex-shrink:
+        0;
+
+    padding:
+        25px 12px;
+
+    border-right:
+        1px solid var(--linha);
+
+    background:
+        rgba(255,255,255,.015);
+
+}
+
+
+.menu-titulo {
+
+    padding:
+        0 10px 10px;
+
+    color:
+        #555a65;
+
+    font-size:
+        .48rem;
+
+    font-weight:
+        800;
+
+    letter-spacing:
+        .18em;
+
+}
+
+
+.menu-lateral a {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        10px;
+
+    padding:
+        10px;
+
+    margin-bottom:
+        2px;
+
+    border-radius:
+        7px;
+
+    color:
+        #777b85;
+
+    font-size:
+        .65rem;
+
+    text-decoration:
+        none;
+
+    transition:
+        .2s;
+
+}
+
+
+.menu-lateral a span {
+
+    width:
+        20px;
+
+    text-align:
+        center;
+
+}
+
+
+.menu-lateral a:hover {
+
+    background:
+        rgba(255,255,255,.05);
+
+    color:
+        #ddd;
+
+}
+
+
+.menu-lateral a.ativo {
+
+    background:
+        rgba(77,141,255,.1);
+
+    color:
+        #70a3ff;
+
+}
+
+
+.separador {
+
+    height:
+        1px;
+
+    margin:
+        20px 8px;
+
+    background:
+        var(--linha);
+
+}
+
+
+.versao {
+
+    position:
+        absolute;
+
+    bottom:
+        55px;
+
+    width:
+        160px;
+
+    padding:
+        10px;
+
+    color:
+        #41454e;
+
+    font-size:
+        .48rem;
+
+    line-height:
+        1.6;
+
+}
+
+
+/* =========================================================
+   ARQUIVOS
+   ========================================================= */
+
+.arquivos {
+
+    flex:
+        1;
+
+    min-width:
+        0;
+
+    display:
+        flex;
+
+    flex-direction:
+        column;
+
+    padding:
+        30px;
+
+}
+
+
+.cabecalho-arquivos {
+
+    display:
+        flex;
+
+    align-items:
+        flex-end;
+
+    justify-content:
+        space-between;
+
+    padding-bottom:
+        25px;
+
+}
+
+
+.mini-titulo {
+
+    color:
+        #555b67;
+
+    font-size:
+        .5rem;
+
+    font-weight:
+        800;
+
+    letter-spacing:
+        .2em;
+
+}
+
+
+.cabecalho-arquivos h1 {
+
+    margin-top:
+        5px;
+
+    font-size:
+        2rem;
+
+    letter-spacing:
+        -.05em;
+
+}
+
+
+.contador {
+
+    color:
+        #555b67;
+
+    font-size:
+        .55rem;
+
+}
+
+
+.contador strong {
+
+    color:
+        #aaa;
+
+    font-size:
+        1.3rem;
+
+}
+
+
+/* =========================================================
+   GRID
+   ========================================================= */
+
+.grid-arquivos {
+
+    display:
+        grid;
+
+    grid-template-columns:
+        repeat(
+            auto-fill,
+            minmax(145px, 1fr)
+        );
+
+    gap:
+        12px;
+
+    overflow-y:
+        auto;
+
+    padding:
+        10px 5px 30px;
+
+}
+
+
+.arquivo {
+
+    position:
+        relative;
+
+    min-height:
+        160px;
+
+    padding:
+        18px;
+
+    border:
+        1px solid transparent;
+
+    border-radius:
+        10px;
+
+    transition:
+        .25s;
+
+}
+
+
+.arquivo:hover {
+
+    border-color:
+        var(--linha);
+
+    background:
+        rgba(255,255,255,.035);
+
+}
+
+
+.icone-pasta {
+
+    width:
+        75px;
+
+    height:
+        65px;
+
+    border:
+        none;
+
+    background:
+        transparent;
+
+    cursor:
+        pointer;
+
+    transition:
+        transform .25s;
+
+}
+
+
+.icone-pasta span {
+
+    font-size:
+        3.5rem;
+
+    filter:
+        drop-shadow(
+            0 10px 15px rgba(0,0,0,.3)
+        );
+
+}
+
+
+.arquivo:hover
+.icone-pasta {
+
+    transform:
+        translateY(-5px)
+        scale(1.05);
+
+}
+
+
+.nome-arquivo {
+
+    margin-top:
+        8px;
+
+    color:
+        #ddd;
+
+    font-size:
+        .68rem;
+
+    font-weight:
+        700;
+
+}
+
+
+.arquivo small {
+
+    display:
+        block;
+
+    margin-top:
+        6px;
+
+    color:
+        #555a64;
+
+    font-size:
+        .5rem;
+
+}
+
+
+.restrito .icone-pasta span {
+
+    filter:
+        grayscale(1);
+
+}
+
+
+.oculto {
+
+    opacity:
+        .45;
+
+}
+
+
+/* =========================================================
+   BARRA INFERIOR
+   ========================================================= */
+
+.barra-inferior {
+
+    display:
+        flex;
+
+    justify-content:
+        space-between;
+
+    padding:
+        10px 5px;
+
+    border-top:
+        1px solid var(--linha);
+
+    color:
+        #4e535d;
+
+    font-size:
+        .5rem;
+
+}
+
+
+.barra-inferior span:last-child {
+
+    color:
+        #6c727c;
+
+}
+
+
+/* =========================================================
+   STATUS
+   ========================================================= */
+
+.barra-status {
+
+    height:
+        28px;
+
+    display:
+        flex;
+
+    justify-content:
+        space-between;
+
+    align-items:
+        center;
+
+    padding:
+        0 15px;
+
+    border-top:
+        1px solid var(--linha);
+
+    color:
+        #4c5058;
+
+    font-size:
+        .47rem;
+
+}
+
+
+/* =========================================================
+   JANELA
+   ========================================================= */
+
+.janela {
+
+    position:
+        fixed;
+
+    z-index:
+        100;
+
+    top:
+        50%;
+
+    left:
+        50%;
+
+    width:
+        min(600px, 90vw);
+
+    max-height:
+        80vh;
+
+    overflow:
+        hidden;
+
+    transform:
+        translate(-50%, -50%)
+        scale(.9);
+
+    opacity:
+        0;
+
+    pointer-events:
+        none;
+
+    border:
+        1px solid rgba(255,255,255,.15);
+
+    border-radius:
+        10px;
+
+    background:
+        #111319;
+
+    box-shadow:
+        0 30px 100px rgba(0,0,0,.7);
+
+    transition:
+        .3s;
+
+}
+
+
+.janela.aberta {
+
+    opacity:
+        1;
+
+    transform:
+        translate(-50%, -50%)
+        scale(1);
+
+    pointer-events:
+        auto;
+
+}
+
+
+.janela-topo {
+
+    height:
+        45px;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        space-between;
+
+    padding:
+        0 15px;
+
+    border-bottom:
+        1px solid var(--linha);
+
+    color:
+        #aaa;
+
+    font-size:
+        .6rem;
+
+}
+
+
+.janela-topo button {
+
+    border:
+        none;
+
+    background:
+        transparent;
+
+    color:
+        #777;
+
+    font-size:
+        1.2rem;
+
+    cursor:
+        pointer;
+
+}
+
+
+.janela-conteudo {
+
+    padding:
+        35px;
+
+    color:
+        #aaa;
+
+    font-size:
+        .75rem;
+
+    line-height:
+        1.8;
+
+}
+
+
+/* =========================================================
+   ALERTA
+   ========================================================= */
+
+.alerta {
+
+    position:
+        fixed;
+
+    inset:
+        0;
+
+    z-index:
+        200;
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    background:
+        rgba(0,0,0,.45);
+
+    opacity:
+        0;
+
+    pointer-events:
+        none;
+
+    transition:
+        .2s;
+
+}
+
+
+.alerta.mostrar {
+
+    opacity:
+        1;
+
+    pointer-events:
+        auto;
+
+}
+
+
+.alerta-caixa {
+
+    display:
+        flex;
+
+    align-items:
+        center;
+
+    gap:
+        18px;
+
+    width:
+        min(380px, 90%);
+
+    padding:
+        25px;
+
+    border:
+        1px solid rgba(255,80,80,.3);
+
+    border-radius:
+        10px;
+
+    background:
+        #151216;
+
+    box-shadow:
+        0 20px 60px rgba(0,0,0,.6);
+
+}
+
+
+.alerta-icone {
+
+    width:
+        38px;
+
+    height:
+        38px;
+
+    display:
+        grid;
+
+    place-items:
+        center;
+
+    border-radius:
+        50%;
+
+    background:
+        rgba(255,80,80,.12);
+
+    color:
+        var(--vermelho);
+
+    font-weight:
+        900;
+
+}
+
+
+.alerta-caixa strong {
+
+    font-size:
+        .75rem;
+
+}
+
+
+.alerta-caixa p {
+
+    margin-top:
+        5px;
+
+    color:
+        #777;
+
+    font-size:
+        .6rem;
+
+}
+
+
+/* =========================================================
+   RESPONSIVO
+   ========================================================= */
+
+@media (max-width: 750px) {
+
+    body {
+
+        overflow:
+            auto;
+
+    }
+
+
+    .computador {
+
+        position:
+            relative;
+
+        inset:
+            20px;
+
+        width:
+            calc(100% - 40px);
+
+        min-height:
+            calc(100vh - 40px);
+
+    }
+
+
+    .menu-lateral {
+
+        display:
+            none;
+
+    }
+
+
+    .pesquisa {
+
+        display:
+            none;
+
+    }
+
+
+    .caminho {
+
+        display:
+            flex;
+
+    }
+
+
+    .arquivos {
+
+        padding:
+            20px;
+
+    }
+
+
+    .grid-arquivos {
+
+        grid-template-columns:
+            repeat(2, 1fr);
+
+    }
+
+}
+
+
+@media (max-width: 450px) {
+
+    .barra-navegacao {
+
+        gap:
+            4px;
+
+    }
+
+
+    .barra-navegacao button {
+
+        width:
+            27px;
+
+        height:
+            27px;
+
+    }
+
+
+    .grid-arquivos {
+
+        grid-template-columns:
+            1fr 1fr;
+
+    }
+
+
+    .arquivo {
+
+        min-height:
+            140px;
+
+        padding:
+            10px;
+
+    }
+
+}
